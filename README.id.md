@@ -40,11 +40,11 @@ Karena inbox web publik dinonaktifkan, seluruh mailbox hanya dapat dibuat dan di
 ## Cara Unduh & Mulai Cepat
 
 1. Unduh rilis terbaru dari halaman [**GitHub Releases**](https://github.com/aozora-kenzu/BotSec-TempMail-Desktop/releases/latest):
-   - **File Executable Langsung:** `BotSec-TempMail-v1.0.0-win-x64.exe` *(langsung jalankan)*
-   - **Arsip Portable ZIP:** `BotSec-TempMail-v1.0.0-win-x64.zip` *(ekstrak lalu jalankan)*
+   - **File Executable Langsung:** `BotSec-TempMail-v1.0.1-win-x64.exe` *(langsung jalankan)*
+   - **Arsip Portable ZIP:** `BotSec-TempMail-v1.0.1-win-x64.zip` *(ekstrak lalu jalankan)*
 2. *(Opsional)* Verifikasi integritas file dengan `SHA256SUMS.txt` di PowerShell:
    ```powershell
-   Get-FileHash .\BotSec-TempMail-v1.0.0-win-x64.exe -Algorithm SHA256
+   Get-FileHash .\BotSec-TempMail-v1.0.1-win-x64.exe -Algorithm SHA256
    ```
 3. Buka aplikasi, masukkan **License Key** (`BSEC-XXXX-XXXX-XXXX-XXXX`), lalu klik **Connect & Unlock**.
 4. Pilih domain aktif, tentukan format alias (atau isi custom alias), dan klik **+ Generate Temp Mail**.
