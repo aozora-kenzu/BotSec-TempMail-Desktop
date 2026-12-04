@@ -40,11 +40,11 @@ Because public web inboxes are intentionally disabled, mailboxes can only be cre
 ## Download & Quick Start
 
 1. Download the latest release from [**GitHub Releases**](https://github.com/aozora-kenzu/BotSec-TempMail-Desktop/releases/latest):
-   - **Standalone Executable:** `BotSec-TempMail-v1.0.1-win-x64.exe` *(run directly)*
-   - **Portable Archive:** `BotSec-TempMail-v1.0.1-win-x64.zip` *(extract anywhere and run)*
+   - **Standalone Executable:** `BotSec-TempMail-v1.0.2-win-x64.exe` *(run directly)*
+   - **Portable Archive:** `BotSec-TempMail-v1.0.2-win-x64.zip` *(extract anywhere and run)*
 2. *(Optional)* Verify file integrity with `SHA256SUMS.txt` in PowerShell:
    ```powershell
-   Get-FileHash .\BotSec-TempMail-v1.0.1-win-x64.exe -Algorithm SHA256
+   Get-FileHash .\BotSec-TempMail-v1.0.2-win-x64.exe -Algorithm SHA256
    ```
 3. Launch the application, verify your **License Key** (`BSEC-XXXX-XXXX-XXXX-XXXX`), and click **Connect & Unlock**.
 4. Select an active domain, choose an alias format (or enter a custom alias), and click **+ Generate Temp Mail**.
