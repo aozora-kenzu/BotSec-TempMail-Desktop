@@ -4,13 +4,23 @@
 
 **Portable, Frameless, Receive-Only Temporary Email Client for Windows**
 
-[![Latest Release](https://img.shields.io/github/v/release/aozora-kenzu/BotSec-TempMail-Desktop?style=flat-square&color=3b82f6)](https://github.com/aozora-kenzu/BotSec-TempMail-Desktop/releases/latest)
-[![Total Downloads](https://img.shields.io/github/downloads/aozora-kenzu/BotSec-TempMail-Desktop/total?style=flat-square&color=22c55e)](https://github.com/aozora-kenzu/BotSec-TempMail-Desktop/releases)
-[![Platform](https://img.shields.io/badge/Platform-Windows%20x64-0078D6?style=flat-square&logo=windows)](https://github.com/aozora-kenzu/BotSec-TempMail-Desktop/releases/latest)
-[![Portable](https://img.shields.io/badge/Portable-Zero%20Install-10b981?style=flat-square)](https://github.com/aozora-kenzu/BotSec-TempMail-Desktop/releases/latest)
-[![Built With](https://img.shields.io/badge/Built%20With-Rust%20%2B%20Tauri%20v2-f97316?style=flat-square&logo=tauri)](https://tauri.app/)
-[![License](https://img.shields.io/badge/License-Proprietary-64748b?style=flat-square)](./LICENSE)
-[![Telegram](https://img.shields.io/badge/Telegram-%40AozoraKZ-26A5E4?style=flat-square&logo=telegram)](https://t.me/AozoraKZ)
+<p>
+  <a href="https://github.com/aozora-kenzu/BotSec-TempMail-Desktop/releases"><img src="https://badges.botsec.dev/github/v/release/aozora-kenzu/BotSec-TempMail-Desktop?logo=github&amp;logoColor=white" alt="Release" /></a>
+  <a href="https://github.com/aozora-kenzu/BotSec-TempMail-Desktop/commits/main"><img src="https://badges.botsec.dev/github/last-commit/aozora-kenzu/BotSec-TempMail-Desktop?logo=github&amp;logoColor=white" alt="Last commit" /></a>
+</p>
+
+<p>
+  <a href="./LICENSE"><img src="https://badges.botsec.dev/badge/License-Proprietary-64748b?logo=github&amp;logoColor=white" alt="License: Proprietary" /></a>
+  <a href="https://github.com/aozora-kenzu/BotSec-TempMail-Desktop/releases"><img src="https://badges.botsec.dev/github/downloads/aozora-kenzu/BotSec-TempMail-Desktop/total?logo=github&amp;logoColor=white" alt="Total downloads" /></a>
+  <img src="https://badges.botsec.dev/badge/Windows-10%2F11-0078D4" alt="Windows 10/11" />
+  <a href="https://tauri.app/"><img src="https://badges.botsec.dev/badge/Tauri-v2%20%2B%20Rust-F59E0B?logo=tauri&amp;logoColor=white" alt="Tauri v2 + Rust" /></a>
+</p>
+
+<p>
+  <a href="https://t.me/AozoraKZ"><img src="https://badges.botsec.dev/badge/Telegram-2CA5E0?logo=telegram&amp;logoColor=white" alt="Telegram" /></a>
+  <a href="mailto:aozora@botsec.dev"><img src="https://badges.botsec.dev/badge/Email-D14836?logo=gmail&amp;logoColor=white" alt="Email" /></a>
+  <a href="https://botsec.dev"><img src="https://badges.botsec.dev/badge/Website-58a6ff?logo=googlechrome&amp;logoColor=white" alt="Website" /></a>
+</p>
 
 **Language:** **English** | [Bahasa Indonesia](./README.id.md)
 
