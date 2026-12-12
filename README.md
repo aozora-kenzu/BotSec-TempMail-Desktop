@@ -1,25 +1,26 @@
 <div align="center">
 
-# BotSec TempMail Desktop
+<h1>BotSec TempMail Desktop (v1.0.4)</h1>
 
-**Portable, Frameless, Receive-Only Temporary Email Client for Windows**
+<p><strong>Portable, Frameless, Receive-Only Temporary Email Client for Windows</strong><br />
+Built with <strong>Rust</strong> + <strong>Tauri v2</strong> &middot; Zed-Inspired Frameless Dark UI &middot; IoskeleyMono</p>
 
 <p>
-  <a href="https://github.com/aozora-kenzu/BotSec-TempMail-Desktop/releases"><img src="https://badges.botsec.dev/github/v/release/aozora-kenzu/BotSec-TempMail-Desktop?logo=github&amp;logoColor=white" alt="Release" /></a>
-  <a href="https://github.com/aozora-kenzu/BotSec-TempMail-Desktop/commits/main"><img src="https://badges.botsec.dev/github/last-commit/aozora-kenzu/BotSec-TempMail-Desktop?logo=github&amp;logoColor=white" alt="Last commit" /></a>
+  <a href="https://github.com/aozora-kenzu/BotSec-TempMail-Desktop/releases"><img src="https://badges.botsec.dev/github/v/release/aozora-kenzu/BotSec-TempMail-Desktop?logo=github&logoColor=white" alt="Release" /></a>
+  <a href="https://github.com/aozora-kenzu/BotSec-TempMail-Desktop/commits/main"><img src="https://badges.botsec.dev/github/last-commit/aozora-kenzu/BotSec-TempMail-Desktop?logo=github&logoColor=white" alt="Last commit" /></a>
 </p>
 
 <p>
-  <a href="./LICENSE"><img src="https://badges.botsec.dev/badge/License-Proprietary-64748b?logo=github&amp;logoColor=white" alt="License: Proprietary" /></a>
-  <a href="https://github.com/aozora-kenzu/BotSec-TempMail-Desktop/releases"><img src="https://badges.botsec.dev/github/downloads/aozora-kenzu/BotSec-TempMail-Desktop/total?logo=github&amp;logoColor=white" alt="Total downloads" /></a>
+  <a href="./LICENSE"><img src="https://badges.botsec.dev/badge/License-Proprietary-64748b?logo=github&logoColor=white" alt="License: Proprietary" /></a>
+  <a href="https://github.com/aozora-kenzu/BotSec-TempMail-Desktop/releases"><img src="https://badges.botsec.dev/github/downloads/aozora-kenzu/BotSec-TempMail-Desktop/total?logo=github&logoColor=white" alt="Total downloads" /></a>
   <img src="https://badges.botsec.dev/badge/Windows-10%2F11-0078D4" alt="Windows 10/11" />
-  <a href="https://tauri.app/"><img src="https://badges.botsec.dev/badge/Tauri-v2%20%2B%20Rust-F59E0B?logo=tauri&amp;logoColor=white" alt="Tauri v2 + Rust" /></a>
+  <a href="https://tauri.app/"><img src="https://badges.botsec.dev/badge/Tauri-v2%20%2B%20Rust-F59E0B?logo=tauri&logoColor=white" alt="Tauri v2 + Rust" /></a>
 </p>
 
 <p>
-  <a href="https://t.me/AozoraKZ"><img src="https://badges.botsec.dev/badge/Telegram-2CA5E0?logo=telegram&amp;logoColor=white" alt="Telegram" /></a>
-  <a href="mailto:aozora@botsec.dev"><img src="https://badges.botsec.dev/badge/Email-D14836?logo=gmail&amp;logoColor=white" alt="Email" /></a>
-  <a href="https://botsec.dev"><img src="https://badges.botsec.dev/badge/Website-58a6ff?logo=googlechrome&amp;logoColor=white" alt="Website" /></a>
+  <a href="https://t.me/AozoraKZ"><img src="https://badges.botsec.dev/badge/Telegram-2CA5E0?logo=telegram&logoColor=white" alt="Telegram" /></a>
+  <a href="mailto:aozora@botsec.dev"><img src="https://badges.botsec.dev/badge/Email-D14836?logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://botsec.dev"><img src="https://badges.botsec.dev/badge/Website-58a6ff?logo=googlechrome&logoColor=white" alt="Website" /></a>
 </p>
 
 **Language:** **English** | [Bahasa Indonesia](./README.id.md)
@@ -36,7 +37,7 @@ Because public web inboxes are intentionally disabled, mailboxes can only be cre
 
 ---
 
-## Key Features
+## Highlights
 
 - **Portable Single `.exe` (Zero Install):** No installer required — copy and run directly on Windows 10 / 11 (x64).
 - **Zed-Inspired Frameless Dark UI:** Crisp custom titlebar, `IoskeleyMono` typography, compact collapsible Mailboxes sidebar, thin dark scrollbars, and draggable Inbox / Reader splitter.
@@ -47,7 +48,15 @@ Because public web inboxes are intentionally disabled, mailboxes can only be cre
 
 ---
 
-## Download & Quick Start
+## Security & HWID Model
+
+- **Receive-Only Architecture:** Inbound-only mail reception with automatic server-side TTL cleanup; no outbound SMTP surface.
+- **Client & Hardware Binding:** API requests enforce verified client signatures over TLS (`https://temp.botsec.dev`), active license tokens, and optional Windows `MachineGuid` SHA-256 HWID locking.
+- **HTML & Tracking Protection:** Dangerous tags (`<script>`, `<iframe>`, `<form>`, inline event handlers) are stripped on the server, and external `http(s)` images are blocked by default.
+
+---
+
+## Portable Setup & Directory Layout
 
 1. Download the latest release from [**GitHub Releases**](https://github.com/aozora-kenzu/BotSec-TempMail-Desktop/releases/latest):
    - **Standalone Executable:** `BotSec-TempMail-v1.0.4-win-x64.exe` *(run directly)*
@@ -64,26 +73,35 @@ Because public web inboxes are intentionally disabled, mailboxes can only be cre
 - Microsoft Edge WebView2 Runtime *(pre-installed on Windows 11 and modern Windows 10)*
 - Active **BotSec TempMail License Key**
 
----
-
-## Built-In Auto-Update (`Update & Restart`)
-
-You never need to manually re-download new releases:
-1. On startup, the app silently checks `GitHub Releases` for newer versions.
-2. Click **About** in the top-right titlebar (a green dot indicates when a new release is available) or click **↻ Check App Update**.
-3. When a new version is found, click **Update & Restart** — the app downloads the signed release binary, verifies its executable header, swaps the binary seamlessly, and relaunches automatically.
+```text
+BotSec-TempMail-Desktop/
+├── BotSec-TempMail-v1.0.4-win-x64.exe   # Standalone portable executable (no installer)
+└── BotSec-TempMail-v1.0.4-win-x64.zip   # Portable archive (extract anywhere and run)
+```
 
 ---
 
-## Security & HWID Model
+## Build, Test & Publish from Source
 
-- **Receive-Only Architecture:** Inbound-only mail reception with automatic server-side TTL cleanup; no outbound SMTP surface.
-- **Client & Hardware Binding:** API requests enforce verified client signatures over TLS (`https://temp.botsec.dev`), active license tokens, and optional Windows `MachineGuid` SHA-256 HWID locking.
-- **HTML & Tracking Protection:** Dangerous tags (`<script>`, `<iframe>`, `<form>`, inline event handlers) are stripped on the server, and external `http(s)` images are blocked by default.
+This repository contains documentation only (`README.md`, `README.id.md`, `LICENSE`) — no application source code or build tooling lives here, so there are no build-from-source commands to run. New versions are distributed as a portable `.exe` / `.zip` via [GitHub Releases](https://github.com/aozora-kenzu/BotSec-TempMail-Desktop/releases).
+
+### CI & Automated Releases
+This repository has no CI workflows — releases are published manually.
 
 ---
 
-## Contact & Licensing
+## Solution Architecture
+
+```text
+BotSec-TempMail-Desktop/
+├── README.md             # English documentation (this file)
+├── README.id.md          # Dokumentasi Bahasa Indonesia
+└── LICENSE               # Proprietary Software License
+```
+
+---
+
+## Support & Links
 
 Need a License Key, additional mailbox quota, custom domain routing, or technical support?
 
@@ -91,7 +109,10 @@ Need a License Key, additional mailbox quota, custom domain routing, or technica
 - **Email:** [aozora@botsec.dev](mailto:aozora@botsec.dev)
 - **Website:** [https://botsec.dev](https://botsec.dev)
 - **Telegram:** [https://t.me/AozoraKZ](https://t.me/AozoraKZ)
+- **Repository:** [https://github.com/aozora-kenzu/BotSec-TempMail-Desktop](https://github.com/aozora-kenzu/BotSec-TempMail-Desktop)
 
 ---
 
-<sub>Copyright © 2026 AKZ Team. All rights reserved. See [LICENSE](./LICENSE) for details.</sub>
+## License
+
+Copyright © 2026 AKZ Team. All rights reserved. See [LICENSE](./LICENSE) for details. This software is proprietary — it is licensed only to authorized license holders.
