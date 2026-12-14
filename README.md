@@ -103,13 +103,12 @@ BotSec-TempMail-Desktop/
 
 ## Support & Links
 
-Need a License Key, additional mailbox quota, custom domain routing, or technical support?
-
-- **Developer:** AKZ Team
+- **Developer:** Aozora Kenzu
+- **Organization:** AKZ Team
 - **Email:** [aozora@botsec.dev](mailto:aozora@botsec.dev)
 - **Website:** [https://botsec.dev](https://botsec.dev)
-- **Telegram:** [https://t.me/AozoraKZ](https://t.me/AozoraKZ)
-- **Repository:** [https://github.com/aozora-kenzu/BotSec-TempMail-Desktop](https://github.com/aozora-kenzu/BotSec-TempMail-Desktop)
+- **Telegram:** [@AozoraKZ](https://t.me/AozoraKZ)
+- **Repository:** [aozora-kenzu/BotSec-TempMail-Desktop](https://github.com/aozora-kenzu/BotSec-TempMail-Desktop)
 
 ---
 
